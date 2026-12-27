@@ -3684,6 +3684,61 @@
       "kept": 1023,
       "emailed": true,
       "note": "All sources answered."
+    },
+    {
+      "run_at": "2026-12-28T06:10:36+08:00",
+      "checked": [
+        {
+          "source": "MyCareersFuture",
+          "query": "artificial intelligence",
+          "results": 40
+        },
+        {
+          "source": "MyCareersFuture",
+          "query": "machine learning",
+          "results": 40
+        },
+        {
+          "source": "MyCareersFuture",
+          "query": "generative AI",
+          "results": 40
+        },
+        {
+          "source": "MyCareersFuture",
+          "query": "innovation",
+          "results": 40
+        },
+        {
+          "source": "Company site",
+          "query": "greenhouse:databricks",
+          "results": 22
+        },
+        {
+          "source": "Company site",
+          "query": "greenhouse:stripe",
+          "results": 57
+        },
+        {
+          "source": "Company site",
+          "query": "greenhouse:anthropic",
+          "results": 12
+        },
+        {
+          "source": "Company site",
+          "query": "lever:palantir",
+          "results": 5
+        },
+        {
+          "source": "LinkedIn (job alert emails)",
+          "query": "alerts",
+          "results": 27
+        }
+      ],
+      "found": 44,
+      "new": 1,
+      "kept": 994,
+      "emailed": true,
+      "note": "All sources answered."
     }
   ]
 }
